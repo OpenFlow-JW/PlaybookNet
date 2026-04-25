@@ -1,0 +1,8 @@
+{
+  "name": "playbooknet",
+  "private": true,
+  "version": "0.0.1",
+  "type": "module",
+  "description": "PlaybookNet (early) — follow/review/mount playbooks",
+  "license": "Apache-2.0"
+}
